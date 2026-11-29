@@ -20,6 +20,9 @@ public class PedidoResponseDTO {
     @Schema(description = "Nome do cliente", example = "João Silva")
     private String nomeCliente;
 
+    @Schema(description = "Telefone do cliente, usado para abrir conversa no WhatsApp", example = "+55 11 90000-0001", nullable = true)
+    private String telefoneCliente;
+
     @Schema(description = "Tipo do pedido", example = "ORCAMENTO")
     private TipoPedido tipoPedido;
 
@@ -72,6 +75,14 @@ public class PedidoResponseDTO {
 
     public void setNomeCliente(String nomeCliente) {
         this.nomeCliente = nomeCliente;
+    }
+
+    public String getTelefoneCliente() {
+        return telefoneCliente;
+    }
+
+    public void setTelefoneCliente(String telefoneCliente) {
+        this.telefoneCliente = telefoneCliente;
     }
 
     public TipoPedido getTipoPedido() {

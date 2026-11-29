@@ -33,6 +33,7 @@ public class PedidoMapper {
         response.setIdPedido(pedido.getIdPedido());
         response.setClienteId(pedido.getCliente().getIdCliente());
         response.setNomeCliente(pedido.getCliente().getNome());
+        response.setTelefoneCliente(pedido.getCliente().getTelefone());
         response.setTipoPedido(pedido.getTipoPedido());
         response.setStatusPedido(pedido.getStatusPedido());
         response.setFormaEntrega(pedido.getFormaEntrega());
