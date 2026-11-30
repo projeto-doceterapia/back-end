@@ -1,5 +1,6 @@
 package br.com.doceterapia.api.dto;
 
+import br.com.doceterapia.api.config.SomenteDona;
 import br.com.doceterapia.api.enums.OrigemMovimentacao;
 import br.com.doceterapia.api.enums.TipoMovimentacao;
 import br.com.doceterapia.api.enums.UnidadeMedida;
@@ -29,6 +30,7 @@ public class MovimentacaoEstoqueResponseDTO {
     private UnidadeMedida unidadeInformada;
 
     @Schema(description = "Custo unitário registrado, quando houve preço", example = "7.5000")
+    @SomenteDona
     private BigDecimal custoUnitario;
 
     @Schema(description = "Origem da movimentação", example = "NOTA_IMAGEM")

@@ -1,5 +1,6 @@
 package br.com.doceterapia.api.dto;
 
+import br.com.doceterapia.api.config.SomenteDona;
 import io.swagger.v3.oas.annotations.media.Schema;
 import java.math.BigDecimal;
 
@@ -28,9 +29,11 @@ public class ItemPedidoResponseDTO {
     private BigDecimal valorTotal;
 
     @Schema(description = "Custo estimado do item em reais", example = "30.00")
+    @SomenteDona
     private BigDecimal custoEstimadoItem;
 
     @Schema(description = "Margem de lucro do item em reais", example = "61.80")
+    @SomenteDona
     private BigDecimal margemLucroItem;
 
     @Schema(description = "Observação sobre o item", example = "Sem glúten")

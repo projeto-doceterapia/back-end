@@ -1,5 +1,6 @@
 package br.com.doceterapia.api.dto;
 
+import br.com.doceterapia.api.config.SomenteDona;
 import br.com.doceterapia.api.enums.StatusAtivo;
 import br.com.doceterapia.api.enums.UnidadeMedida;
 import io.swagger.v3.oas.annotations.media.Schema;
@@ -36,6 +37,7 @@ public class InsumoResponseDTO {
     private String marca;
 
     @Schema(description = "Custo unitário do insumo", example = "15.5000")
+    @SomenteDona
     private BigDecimal custoUnitario;
 
     public Integer getIdInsumo() {
