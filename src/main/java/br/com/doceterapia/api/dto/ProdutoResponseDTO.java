@@ -1,5 +1,6 @@
 package br.com.doceterapia.api.dto;
 
+import br.com.doceterapia.api.config.SomenteDona;
 import io.swagger.v3.oas.annotations.media.Schema;
 import java.math.BigDecimal;
 import br.com.doceterapia.api.enums.StatusAtivo;
@@ -21,15 +22,18 @@ public class ProdutoResponseDTO {
     private String nome;
 
     @Schema(description = "Custo estimado calculado pela ficha técnica mais custos indiretos; nulo quando a ficha não permite calcular", example = "25.50")
+    @SomenteDona
     private BigDecimal custoEstimado;
 
     @Schema(description = "Preço atual do produto em reais", example = "89.90")
     private BigDecimal precoAtual;
 
     @Schema(description = "Preço sugerido calculado, arredondado para cima ao próximo múltiplo de R$ 0,50; nulo quando o custo é indisponível", example = "99.90")
+    @SomenteDona
     private BigDecimal precoSugerido;
 
     @Schema(description = "Margem de lucro do produto em percentual sobre o custo; nula quando vale a margem padrão", example = "60.00")
+    @SomenteDona
     private BigDecimal margemLucro;
 
     @Schema(description = "Unidade de produção do produto", example = "UNIDADE")
@@ -45,6 +49,7 @@ public class ProdutoResponseDTO {
     private String descricao;
 
     @Schema(description = "Indica que o preço atual está abaixo do preço sugerido; falso quando faltar algum dos dois", example = "true")
+    @SomenteDona
     private boolean precoAbaixoDoSugerido;
 
     public Integer getIdProduto() {
